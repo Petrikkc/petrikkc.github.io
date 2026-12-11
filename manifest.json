@@ -1,0 +1,18 @@
+{
+  "name": "SwapYep — Pengingat World",
+  "short_name": "SwapYep",
+  "description": "Aplikasi mobile pengingat world dengan pop-up notifikasi dan suara alarm.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
